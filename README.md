@@ -1,4 +1,4 @@
-# Team SAE NIE KS website
+# Team SAENIEKS website
 
 A responsive, single-page sponsor introduction built from the supplied presentation. It uses plain HTML, CSS and JavaScript, with the deck's extracted photography and crest in `assets/`.
 
